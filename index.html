@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="mb-[200px]">
+    <nav>
+      <ul
+        class="flex justify-between items-center py-[24px] md:px-[50px] max-md:px-[16px]"
+      >
+        <li class="max-md:w-max max-md:h-max">
+          <img
+            src="/imgs/logo black.svg"
+            alt=""
+            class="md:w-[83px] md:h-[59px] max-md:w-[62px] max-md:h-[44px]"
+          />
+        </li>
+        <span class="md:flex gap-[24px] items-center max-md:hidden">
+          <li
+            class="text-[#27272766] hover:text-[#272727] transition-all duration-500 cursor-pointer text-[16px]"
+          >
+            Главная
+          </li>
+          <li
+            class="text-[#27272766] hover:text-[#272727] transition-all duration-500 cursor-pointer text-[16px]"
+          >
+            О нас
+          </li>
+          <li
+            class="text-[#27272766] hover:text-[#272727] transition-all duration-500 cursor-pointer text-[16px]"
+          >
+            Каталог
+          </li>
+          <li
+            class="text-[#27272766] hover:text-[#272727] transition-all duration-500 cursor-pointer text-[16px]"
+          >
+            Отзывы
+          </li>
+          <li
+            class="text-[#27272766] hover:text-[#272727] transition-all duration-500 cursor-pointer text-[16px]"
+          >
+            Доставка и оплата
+          </li>
+          <li
+            class="text-[#27272766] hover:text-[#272727] transition-all duration-500 cursor-pointer text-[16px]"
+          >
+            Контакты
+          </li>
+        </span>
+        <span class="md:flex items-center gap-[8px] max-md:hidden">
+          <li class="relative flex items-center">
+            <input
+              type="text"
+              placeholder="Найдите все, что вам нужно"
+              class="focus:outline-none placeholder:text-[#C3974C] bg-[#EEDDC133] px-[17px] py-[14px] w-[328px] h-[47px] border-[1px] border-[#C3974C] rounded-[12px] text-[14px]"
+            />
+            <button
+              class="absolute top-[7px] right-[7px] w-[33px] h-[33px] flex items-center justify-center rounded-[8px]"
+              style="background: linear-gradient(to right, #d8c19a, #c3974c)"
+            >
+              <img src="/imgs/mglass.svg" alt="" />
+            </button>
+          </li>
+          <span class="flex gap-[8px]">
+            <li>
+              <button
+                class="top-[7px] right-[7px] w-[47px] h-[47px] flex items-center justify-center rounded-[8px]"
+                style="background: linear-gradient(to right, #d8c19a, #c3974c)"
+              >
+                <img src="/imgs/heart.svg" alt="" />
+              </button>
+            </li>
+            <li>
+              <button
+                class="top-[7px] right-[7px] w-[47px] h-[47px] flex items-center justify-center rounded-[8px]"
+                style="background: linear-gradient(to right, #d8c19a, #c3974c)"
+              >
+                <img src="/imgs/savat.svg" alt="" />
+              </button>
+            </li>
+            <li>
+              <button
+                class="top-[7px] right-[7px] w-[129px] h-[47px] flex items-center justify-center rounded-[8px] max-md:w-[217px]"
+                style="background: linear-gradient(to right, #d8c19a, #c3974c)"
+              >
+                Вход
+              </button>
+            </li>
+          </span>
+        </span>
+
+        <span
+          class="menu transition-all duration-500 max-md:h-max md:hidden max-md:p-[15px] gap-[8px] max-md:absolute max-md:bg-[#fff] max-md:left-[-150%] max-md:top-[0px] max-md:flex-col-reverse max-md:items-start z-1000 rounded-[12px]"
+          style="box-shadow: 5px 5px 4px 1px #00000026"
+        >
+          <div class="flex justify-between mb-[30px]">
+            <img src="/imgs/logo black.svg" alt="">
+            <img src="/imgs/close.svg" alt="" class="close">
+          </div>
+          <div class="flex flex-col-reverse gap-2 mb-[20px]">
+            <li class="relative flex items-center">
+            <input
+              type="text"
+              placeholder="Найдите все, что вам нужно"
+              class="focus:outline-none placeholder:text-[#C3974C] bg-[#EEDDC133] px-[17px] py-[14px] w-[328px] h-[47px] border-[1px] border-[#C3974C] rounded-[12px] mb-[7px] text-[14px]"
+            />
+            <button
+              class="absolute top-[7px] right-[7px] w-[33px] h-[33px] flex items-center justify-center rounded-[8px]"
+              style="background: linear-gradient(to right, #d8c19a, #c3974c)"
+            >
+              <img src="/imgs/mglass.svg" alt="" />
+            </button>
+          </li>
+          <span class="flex gap-[8px]">
+            <li>
+              <button
+                class="top-[7px] right-[7px] w-[47px] h-[47px] flex items-center justify-center rounded-[8px]"
+                style="background: linear-gradient(to right, #d8c19a, #c3974c)"
+              >
+                <img src="/imgs/heart.svg" alt="" />
+              </button>
+            </li>
+            <li>
+              <button
+                class="top-[7px] right-[7px] w-[47px] h-[47px] flex items-center justify-center rounded-[8px]"
+                style="background: linear-gradient(to right, #d8c19a, #c3974c)"
+              >
+                <img src="/imgs/savat.svg" alt="" />
+              </button>
+            </li>
+            <li>
+              <button
+                class="top-[7px] right-[7px] w-[129px] h-[47px] flex items-center justify-center rounded-[8px] max-md:w-[217px]"
+                style="background: linear-gradient(to right, #d8c19a, #c3974c)"
+              >
+                Вход
+              </button>
+            </li>
+          </span>
+          </div>
+          <ul class="grid grid-cols-2 mb-[50px]">
+            <li class="w-[150px] h-max">
+              <p class="text-[18px] font-[400]">Продукция</p>
+              <p class="text-[14px] text-[#27272799] font-[400]">Силовые кабели</p>
+              <p class="text-[14px] text-[#27272799] font-[400]">Контрольные кабели</p>
+              <p class="text-[14px] text-[#27272799] font-[400]">Специализированные кабели</p>
+            </li>
+            <li class="w-[150px] h-max">
+              <p class="h-[30px] w-[50px]"></p>
+              <p class="text-[14px] text-[#27272799] font-[400]">Кабели для энергетики</p>
+              <p class="text-[14px] text-[#27272799] font-[400]">Транспортные кабели</p>
+              <p class="text-[14px] text-[#27272799] font-[400]">Строительные кабели</p>
+            </li>
+            <li class="w-[150px] h-max">
+              <p class="text-[18px] font-[400]">Компания</p>
+              <p class="text-[14px] text-[#27272799] font-[400]">О нас</p>
+              <p class="text-[14px] text-[#27272799] font-[400]">Отзывы</p>
+              <p class="text-[14px] text-[#27272799] font-[400]">Контакты</p>
+            </li>
+            <li class="w-[150px] h-max">
+              <p class="text-[18px] font-[400]">Социальные сети</p>
+              <p class="text-[14px] text-[#27272799] font-[400]">ВКонтакте</p>
+              <p class="text-[14px] text-[#27272799] font-[400]">WhatsApp*</p>
+              <p class="text-[14px] text-[#27272799] font-[400]">Instagram*</p>
+            </li>
+            <li class="w-[150px] h-max">
+              <p class="text-[18px] font-[400]">Телефон</p>
+              <p class="text-[14px] text-[#27272799] font-[400]">+7 945 434-43-43</p>
+            </li>
+            <li class="w-[150px] h-max">
+              <p class="text-[18px] font-[400]">Почта поддержки:</p>
+              <p class="text-[14px] text-[#27272799] font-[400]">info@geniuselectro.ru</p>
+            </li>
+          </ul>
+          <p class="w-full flex items-center justify-center text-[14px] text-[#27272799]">© 2025 Гениус Электро. Все права защищены.</p>
+        </span>
+        <img
+          src="/imgs/menu.svg"
+          alt=""
+          class="menuicon md:hidden max-md:block"
+        />
+      </ul>
+    </nav>
+    <header class="mb-[100px]">
+      <div
+        class="hero relative w-full h-[294px] max-md:h-[180px] md:py-[64px] max-md:py-[32px] md:px-[50px] max-md:px-[16px] flex items-start flex-col justify-end"
+        style="background-image: url(/imgs/hero.png)"
+      >
+        <p class="text-white max-md:text-[16px] md:text-[18px]">
+          <span class="text-[#FFFFFF66]">Главная - </span>Каталог
+        </p>
+        <p class="z-100 md:text-[64px] max-md:text-[32px] text-white">
+          Каталог
+        </p>
+      </div>
+    </header>
+    <main class="md:px-[50px] max-md:px-[16px]">
+      <section class="flex flex-col items-center md:mb-[100px]">
+        <div class="flex w-full justify-between items-center mb-[48px]">
+          <h1 class="md:text-[32px] max-md:text-[24px]">
+            Кабельно-проводниковые изделия для любых задач
+          </h1>
+          <button
+            class="bg-[#DDDDDD] py-[12px] px-[32px] text-[14px] text-[#27272771] cursor-pointer rounded-[12px] md:block max-md:hidden"
+          >
+            Посмотреть все
+          </button>
+        </div>
+        <div
+          class="grid grid-cols-4 gap-[24px] max-md:grid-cols-2 max-md:mb-[24px]"
+        >
+          <div
+            class="card before:h-[165px] md:w-[317px] md:h-[306px] relative flex justify-center items-center rounded-[16px] max-md:w-[171px] max-md:h-[165px]"
+            style="box-shadow: 0px 0px 4px 0px #76767626"
+          >
+            <img
+              src="/imgs/card1.png"
+              alt="card1"
+              class="md:w-[220px] md:h-[180px] max-md:w-[110px] max-md:h110px rounded-[16px]"
+            />
+            <p
+              class="absolute bottom-[25px] left-[15%] md:text-[24px] max-md:text-[14px]"
+            >
+              Кабель и провод
+            </p>
+          </div>
+          <div
+            class="card before:h-[165px] md:w-[317px] md:h-[306px] relative flex justify-start items-start rounded-[16px] max-md:w-[171px] max-md:h-[165px]"
+            style="box-shadow: 0px 0px 4px 0px #76767626"
+          >
+            <img
+              src="/imgs/card2.png"
+              alt="card1"
+              class="md:w-[220px] md:h-[220px] max-md:w-[110px] rounded-[16px]"
+            />
+            <p
+              class="absolute bottom-[25px] left-[15%] md:text-[24px] max-md:text-[14px]"
+            >
+              Системы для <br />
+              прокладки кабеля
+            </p>
+          </div>
+          <div
+            class="card before:h-[165px] md:w-[317px] md:h-[306px] relative flex justify-center items-start rounded-[16px] max-md:w-[171px] max-md:h-[165px]"
+            style="box-shadow: 0px 0px 4px 0px #76767626"
+          >
+            <img
+              src="/imgs/card3.png"
+              alt="card1"
+              class="md:w-[220px] md:h-[220px] max-md:w-[110px] max-md:h110px rounded-[16px]"
+            />
+            <p
+              class="absolute bottom-[25px] left-[15%] md:text-[24px] max-md:text-[14px]"
+            >
+              Кабельные клемы, <br />
+              наконечники, муфты
+            </p>
+          </div>
+          <div
+            class="card before:h-[165px] md:w-[317px] md:h-[306px] relative flex justify-center items-start rounded-[16px] max-md:w-[171px] max-md:h-[165px]"
+            style="box-shadow: 0px 0px 4px 0px #76767626"
+          >
+            <img
+              src="/imgs/card4.png"
+              alt="card1"
+              class="md:w-[220px] md:h-[220px] max-md:w-[110px] max-md:h110px rounded-[16px]"
+            />
+            <p
+              class="absolute bottom-[25px] left-[15%] md:text-[24px] max-md:text-[14px]"
+            >
+              Монтажные коробки
+            </p>
+          </div>
+        </div>
+        <button
+          class="bg-[#DDDDDD] w-full h-[62px] py-[12px] px-[32px] text-[14px] text-[#27272771] cursor-pointer rounded-[12px] md:hidden max-md:block"
+        >
+          Посмотреть все
+        </button>
+      </section>
+
+      <section class="flex flex-col items-center">
+        <div class="flex w-full justify-between items-center mb-[48px]">
+          <h1 class="md:text-[32px] max-md:text-[24px]">Новые поступления</h1>
+          <button
+            class="bg-[#DDDDDD] py-[12px] px-[32px] text-[14px] text-[#27272771] cursor-pointer rounded-[12px] md:block max-md:hidden"
+          >
+            Посмотреть все
+          </button>
+        </div>
+        <div class="grid md:grid-cols-4 max-md:grid-cols-1 gap-6">
+          <div
+            class="p-[16px] w-[317px] h-[max] rounded-[16px] relative"
+            style="box-shadow: 0px 0px 4px 0px #76767626"
+          >
+            <img
+              src="/imgs/cabel2.png"
+              alt=""
+              width="100%"
+              height="100%"
+              class="md:mb-[16px] object-cover"
+            />
+            <div class="absolute w-[285px] flex top-[16px]">
+              <button
+                class="absolute left-0 flex items-center justify-center text-[14px] text-[#C9A76B] w-[95px] h-[32px] border-[1px] border-[#C9A76B99] rounded-[6px] bg-[#F4EDE1]"
+              >
+                Новинка
+              </button>
+              <button
+                class="absolute right-0 w-[32px] h-[32px] flex items-center justify-center border-[1px] border-[#C9A76B99] bg-none transition-all duration-500 cursor-pointer hover:bg-[#F4EDE1] rounded-[6px]"
+              >
+                <img src="/imgs/like.svg" alt="" />
+              </button>
+            </div>
+            <div>
+              <p class="text-[#27272771] md:mb-[16px] md:text-[14px]">
+                LC1-C5E04-157
+              </p>
+              <p class="md:mb-[16px] md:text-[18px] font-[400]">
+                ITK Витая пара U/UTP 5E 4х2х0,52 нг(А)-FRLSоранж. (305м)
+              </p>
+              <p
+                class="bg-clip-text text-transparent mb-[16px]"
+                style="
+                  background: linear-gradient(to right, #d8c19a, #c3974c);
+                  -webkit-background-clip: text;
+                  background-clip: text;
+                "
+              >
+                67 700,00 ₽ <span class="text-[#8b8b8bcf]">/ шт</span>
+              </p>
+              <div class="flex items-center justify-between">
+                <div
+                  class="flex items-center gap-[20px] py-[17px] px-[8px] rounded-[12px] border-[1px] border-[#27272771]"
+                >
+                  <p
+                    class="plus text-[#27272771] hover:bg-[#F4EDE1] cursor-pointer flex justify-center items-center w-[20px] h-[20px] rounded-[50%]"
+                  >
+                    +
+                  </p>
+                  <p class="counter text-[#27272771]">0</p>
+                  <p
+                    class="minus text-[#27272771] hover:bg-[#F4EDE1] cursor-pointer flex justify-center items-center w-[20px] h-[20px] rounded-[50%]"
+                  >
+                    -
+                  </p>
+                </div>
+                <button
+                  class="py-[18px] px-[47px] rounded-[12px] text-[16px] cursor-pointer"
+                  style="
+                    background: linear-gradient(to right, #d8c19a, #c3974c);
+                  "
+                >
+                  В корзину
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="p-[16px] w-[317px] h-[max] rounded-[16px] relative"
+            style="box-shadow: 0px 0px 4px 0px #76767626"
+          >
+            <img
+              src="/imgs/cabel2.png"
+              alt=""
+              width="100%"
+              height="100%"
+              class="md:mb-[16px] object-cover"
+            />
+            <div class="absolute w-[285px] flex top-[16px]">
+              <button
+                class="absolute right-0 w-[32px] h-[32px] flex items-center justify-center border-[1px] border-[#C9A76B99] bg-none transition-all duration-500 cursor-pointer hover:bg-[#F4EDE1] rounded-[6px]"
+              >
+                <img src="/imgs/like.svg" alt="" />
+              </button>
+            </div>
+            <div>
+              <p class="text-[#27272771] md:mb-[16px] md:text-[14px]">
+                LC1-C5E04-157
+              </p>
+              <p class="md:mb-[16px] md:text-[18px] font-[400]">
+                IEK ITK Кабель связи витая пара U/UTP, кат.5E 4x2х24AWG solid
+              </p>
+              <p
+                class="bg-clip-text text-transparent mb-[16px]"
+                style="
+                  background: linear-gradient(to right, #d8c19a, #c3974c);
+                  -webkit-background-clip: text;
+                  background-clip: text;
+                "
+              >
+                67 700,00 ₽ <span class="text-[#8b8b8bcf]">/ шт</span>
+              </p>
+              <div class="flex items-center justify-between">
+                <div
+                  class="flex items-center gap-[20px] py-[17px] px-[8px] rounded-[12px] border-[1px] border-[#27272771]"
+                >
+                  <p
+                    class="plus text-[#27272771] hover:bg-[#F4EDE1] cursor-pointer flex justify-center items-center w-[20px] h-[20px] rounded-[50%]"
+                  >
+                    +
+                  </p>
+                  <p class="counter text-[#27272771]">0</p>
+                  <p
+                    class="minus text-[#27272771] hover:bg-[#F4EDE1] cursor-pointer flex justify-center items-center w-[20px] h-[20px] rounded-[50%]"
+                  >
+                    -
+                  </p>
+                </div>
+                <button
+                  class="py-[18px] px-[47px] rounded-[12px] text-[16px] cursor-pointer"
+                  style="
+                    background: linear-gradient(to right, #d8c19a, #c3974c);
+                  "
+                >
+                  В корзину
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="p-[16px] w-[317px] h-[max] rounded-[16px] relative"
+            style="box-shadow: 0px 0px 4px 0px #76767626"
+          >
+            <img
+              src="/imgs/cabel2.png"
+              alt=""
+              width="100%"
+              height="100%"
+              class="md:mb-[16px] object-cover"
+            />
+            <div class="absolute w-[285px] flex top-[16px]">
+              <button
+                class="absolute right-0 w-[32px] h-[32px] flex items-center justify-center border-[1px] border-[#C9A76B99] bg-none transition-all duration-500 cursor-pointer hover:bg-[#F4EDE1] rounded-[6px]"
+              >
+                <img src="/imgs/like.svg" alt="" />
+              </button>
+            </div>
+            <div>
+              <p class="text-[#27272771] md:mb-[16px] md:text-[14px]">
+                LC1-C5E04-157
+              </p>
+              <p class="md:mb-[16px] md:text-[18px] font-[400]">
+                IEK ITK Каб. в. п. U/UTP кат. 5E 4х2х24AWG solid PVC серый
+              </p>
+              <p
+                class="bg-clip-text text-transparent mb-[16px]"
+                style="
+                  background: linear-gradient(to right, #d8c19a, #c3974c);
+                  -webkit-background-clip: text;
+                  background-clip: text;
+                "
+              >
+                67 700,00 ₽ <span class="text-[#8b8b8bcf]">/ шт</span>
+              </p>
+              <div class="flex items-center justify-between">
+                <div
+                  class="flex items-center gap-[20px] py-[17px] px-[8px] rounded-[12px] border-[1px] border-[#27272771]"
+                >
+                  <p
+                    class="plus text-[#27272771] hover:bg-[#F4EDE1] cursor-pointer flex justify-center items-center w-[20px] h-[20px] rounded-[50%]"
+                  >
+                    +
+                  </p>
+                  <p class="counter text-[#27272771]">0</p>
+                  <p
+                    class="minus text-[#27272771] hover:bg-[#F4EDE1] cursor-pointer flex justify-center items-center w-[20px] h-[20px] rounded-[50%]"
+                  >
+                    -
+                  </p>
+                </div>
+                <button
+                  class="py-[18px] px-[47px] rounded-[12px] text-[16px] cursor-pointer"
+                  style="
+                    background: linear-gradient(to right, #d8c19a, #c3974c);
+                  "
+                >
+                  В корзину
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="p-[16px] w-[317px] h-[max] rounded-[16px] relative"
+            style="box-shadow: 0px 0px 4px 0px #76767626"
+          >
+            <img
+              src="/imgs/cabel2.png"
+              alt=""
+              width="100%"
+              height="100%"
+              class="md:mb-[16px] object-cover"
+            />
+            <div class="absolute w-[285px] flex top-[16px]">
+              <button
+                class="absolute right-0 w-[32px] h-[32px] flex items-center justify-center border-[1px] border-[#C9A76B99] bg-none transition-all duration-500 cursor-pointer hover:bg-[#F4EDE1] rounded-[6px]"
+              >
+                <img src="/imgs/like.svg" alt="" />
+              </button>
+            </div>
+            <div>
+              <p class="text-[#27272771] md:mb-[16px] md:text-[14px]">
+                LC1-C5E04-157
+              </p>
+              <p class="md:mb-[16px] md:text-[18px] font-[400]">
+                IEK ITK Витая пара U/UTP категории 5E 4х2х24AWG PVC
+              </p>
+              <p
+                class="bg-clip-text text-transparent mb-[16px]"
+                style="
+                  background: linear-gradient(to right, #d8c19a, #c3974c);
+                  -webkit-background-clip: text;
+                  background-clip: text;
+                "
+              >
+                67 700,00 ₽ <span class="text-[#8b8b8bcf]">/ шт</span>
+              </p>
+              <div class="flex items-center justify-between">
+                <div
+                  class="flex items-center gap-[20px] py-[17px] px-[8px] rounded-[12px] border-[1px] border-[#27272771]"
+                >
+                  <p
+                    class="plus text-[#27272771] hover:bg-[#F4EDE1] cursor-pointer flex justify-center items-center w-[20px] h-[20px] rounded-[50%]"
+                  >
+                    +
+                  </p>
+                  <p class="counter text-[#27272771]">0</p>
+                  <p
+                    class="minus text-[#27272771] hover:bg-[#F4EDE1] cursor-pointer flex justify-center items-center w-[20px] h-[20px] rounded-[50%]"
+                  >
+                    -
+                  </p>
+                </div>
+                <button
+                  class="py-[18px] px-[47px] rounded-[12px] text-[16px] cursor-pointer"
+                  style="
+                    background: linear-gradient(to right, #d8c19a, #c3974c);
+                  "
+                >
+                  В корзину
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
